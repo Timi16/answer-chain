@@ -342,10 +342,6 @@ MIT — see `LICENSE` for details.
 
 ---
 
-## 📧 Contact
-
-- Team: hello@answerchain.ng (example)
-- Twitter/X: @answerchain_ng (example)
 
 ---
 
